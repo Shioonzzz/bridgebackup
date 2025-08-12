@@ -37,6 +37,11 @@ All colors MUST be HSL.
     --ring: 222.2 84% 4.9%;
 
     --radius: 0.5rem;
+    /* FlowBridge brand tokens */
+    --brand-start: 222 85% 55%; /* Indigo/blue */
+    --brand-end: 190 95% 45%; /* Cyan/teal */
+    --hero-foreground: 0 0% 100%;
+
 
     --sidebar-background: 0 0% 98%;
 
@@ -101,5 +106,11 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .story-link {
+    @apply underline underline-offset-4 decoration-primary hover:opacity-90 transition-colors;
   }
 }
