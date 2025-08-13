@@ -1,56 +1,69 @@
+import Layout from "@/components/Layout";
 import { Helmet } from "react-helmet-async";
-import { motion } from "framer-motion";
-import Hero from "@/components/sections/Hero";
-import Features from "@/components/sections/Features";
-import HowItWorks from "@/components/sections/HowItWorks";
-import Testimonials from "@/components/sections/Testimonials";
-import FAQ from "@/components/sections/FAQ";
-import WebChat from "@/components/WebChat";
-import Footer from "@/components/sections/Footer";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
 
 const Index = () => {
-  const canonical = typeof window !== "undefined" ? window.location.href : "https://flowbridge.app/";
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      { "@type": "Question", name: "Is this SEO-friendly?", acceptedAnswer: { "@type": "Answer", text: "Yes. We set proper titles, meta tags, and a sitemap for search engines." } },
-      { "@type": "Question", name: "How do you handle errors?", acceptedAnswer: { "@type": "Answer", text: "We validate with Zod, use a 10s timeout, and show clear success/error alerts." } },
-      { "@type": "Question", name: "Can I change the webhook URL?", acceptedAnswer: { "@type": "Answer", text: "Yes. Set VITE_N8N_WEBHOOK_URL in your environment." } },
-      { "@type": "Question", name: "Is the form accessible?", acceptedAnswer: { "@type": "Answer", text: "We provide labels, validation messages, aria attributes, and keyboard-friendly controls." } },
-      { "@type": "Question", name: "Dark mode?", acceptedAnswer: { "@type": "Answer", text: "Automatic dark mode support using the Tailwind design tokens." } },
-    ],
-  } as const;
-
+  const canonical = typeof window !== "undefined" ? window.location.href : "https://example.com/";
   return (
-    <main className="min-h-screen bg-background">
-      <Helmet>
-        <title>FlowBridge — Automate website-to-n8n requests</title>
-        <meta name="description" content="Submit requests from your website to n8n with robust validation, great UX, and modern SEO." />
-        <link rel="canonical" href={canonical} />
-        <meta property="og:title" content="FlowBridge — Automate website-to-n8n requests" />
-        <meta property="og:description" content="Submit requests from your website to n8n with robust validation and great UX." />
-        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-      </Helmet>
-
-      <Hero />
-      <Features />
-      <HowItWorks />
-      <Testimonials />
-      <WebChat />
-      <FAQ />
-      <Footer />
-
-      <motion.div
-        aria-hidden
-        className="pointer-events-none fixed inset-0 -z-10"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.6 }}
-        style={{ background: "radial-gradient(80rem 80rem at 50% -10%, hsl(var(--brand-start)/0.12), transparent)" }}
-      />
-    </main>
+    <Layout>
+      <main className="min-h-screen">
+        <Helmet>
+          <title>Ariyanto Catur Pamungkas</title>
+          <meta
+            name="description"
+            content="Portfolio of Ariyanto Catur Pamungkas, a non-code automation specialist."
+          />
+          <link rel="canonical" href={canonical} />
+        </Helmet>
+        <section className="container mx-auto px-6 py-24 text-center">
+          <h1 className="text-4xl font-heading font-bold md:text-6xl">Ariyanto Catur Pamungkas</h1>
+          <p className="mt-4 text-xl text-muted-foreground">
+            Non-Code Automation Specialist (n8n, Telegram, Google Sheets)
+          </p>
+          <p className="mt-2 text-lg text-muted-foreground">Building no-code workflows for efficient work.</p>
+          <div className="mt-8 flex justify-center gap-4">
+            <Button asChild>
+              <Link to="/projects">View Projects</Link>
+            </Button>
+            <Button asChild variant="secondary">
+              <Link to="/journal">Read Journal</Link>
+            </Button>
+          </div>
+        </section>
+        <section className="container mx-auto px-6 py-16">
+          <h2 className="mb-4 text-2xl font-heading font-semibold">Featured Project</h2>
+          <div className="rounded border p-6">
+            <h3 className="text-xl font-heading font-semibold">AI Finance Assistant via Telegram</h3>
+            <p className="mt-2 text-muted-foreground">
+              Automated finance logging bot using n8n, OCR, STT, and Google Sheets.
+            </p>
+            <Button className="mt-4" asChild>
+              <Link to="/projects/finance-assistant">Read case study</Link>
+            </Button>
+          </div>
+        </section>
+        <section className="container mx-auto px-6 pb-24">
+          <h2 className="mb-4 text-2xl font-heading font-semibold">Latest Journal</h2>
+          <div className="rounded border p-6">
+            <h3 className="text-xl font-heading font-semibold">
+              Building a Finance Logging Bot Without Code (n8n + Telegram)
+            </h3>
+            <p className="mt-2 text-muted-foreground">
+              How I built a finance logging bot using n8n and Telegram.
+            </p>
+            <Button className="mt-4" variant="secondary" asChild>
+              <Link to="/journal">Read more</Link>
+            </Button>
+          </div>
+          <div className="mt-6">
+            <a href="/cv.pdf" className="text-indigo-600 underline">
+              Download CV
+            </a>
+          </div>
+        </section>
+      </main>
+    </Layout>
   );
 };
 
