@@ -37,6 +37,9 @@ const Hero = () => {
           <Button variant="hero" size="lg" onClick={onCTAClick} aria-label="Scroll to request form">
             Submit a Request
           </Button>
+          <Button variant="secondary" size="lg" asChild aria-label="Open authentication page">
+            <a href="/auth">Log in</a>
+          </Button>
           <a href="#how-it-works" className="story-link text-sm">See how it works</a>
         </motion.div>
       </div>
