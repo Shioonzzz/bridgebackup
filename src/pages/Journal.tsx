@@ -29,7 +29,10 @@ const Journal = () => {
             <div key={post.slug} className="rounded border p-4">
               <h2 className="text-xl font-heading font-semibold">{post.title}</h2>
               <p className="text-muted-foreground">{post.description}</p>
-              <Link to="#" className="text-indigo-600 underline">
+              <Link
+                to={`/journal/${post.slug}`}
+                className="text-indigo-600 underline"
+              >
                 Read more
               </Link>
             </div>

@@ -34,7 +34,12 @@ const FinanceAssistant = () => {
         </section>
         <section>
           <h2 className="text-2xl font-heading font-semibold">Demo</h2>
-          <p className="mt-2">Screenshots and video coming soon.</p>
+          <a
+            href="https://t.me/7733603930"
+            className="mt-2 inline-block text-indigo-600 underline"
+          >
+            Try the Telegram demo
+          </a>
         </section>
         <Link to="/projects" className="text-indigo-600 underline">
           ← Back to projects
