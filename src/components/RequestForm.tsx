@@ -30,13 +30,16 @@ type FormValues = z.infer<typeof formSchema>;
 
 const RequestForm = () => {
   const [status, setStatus] = useState<null | { type: "success" | "error"; message: string }>(null);
+
+  const defaultValues = {
+    category: undefined,
+    agree_policy: false,
+    company: "",
+  } satisfies Partial<FormValues>;
+
   const { control, handleSubmit, register, reset, formState: { errors, isSubmitting } } = useForm<FormValues>({
     resolver: zodResolver(formSchema),
-    defaultValues: {
-      category: undefined,
-      agree_policy: false,
-      company: "",
-    } as any,
+    defaultValues,
   });
 
   const onSubmit = async (values: FormValues) => {
@@ -60,9 +63,9 @@ const RequestForm = () => {
       toast({ title: "Request sent", description: "Your request has been sent. We will contact you soon." });
       setStatus({ type: "success", message: "Your request has been sent. We will contact you soon." });
       reset();
-    } catch (e: any) {
+    } catch (e: unknown) {
       console.error(e);
-      const msg = e?.message?.toString?.() || "Something went wrong. Please try again.";
+      const msg = e instanceof Error ? e.message : "Something went wrong. Please try again.";
       toast({ title: "Submission failed", description: msg });
       setStatus({ type: "error", message: msg });
     }

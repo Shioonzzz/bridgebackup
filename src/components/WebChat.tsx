@@ -69,8 +69,9 @@ const WebChat = () => {
         addMessage("system", pretty);
         toast({ title: "Request succeeded", description: `HTTP ${res.status}` });
       }
-    } catch (e: any) {
-      addMessage("system", e?.message || "Network error or CORS blocked this request.");
+    } catch (e: unknown) {
+      const message = e instanceof Error ? e.message : "Network error or CORS blocked this request.";
+      addMessage("system", message);
       toast({ title: "Network error", description: "Check CORS or the URL and try again." });
     } finally {
       setIsLoading(false);
