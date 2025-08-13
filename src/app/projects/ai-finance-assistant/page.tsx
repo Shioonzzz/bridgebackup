@@ -3,16 +3,14 @@
  * npx shadcn-ui@latest init
  * npx shadcn-ui@latest add card badge button separator
  */
-// @ts-nocheck
-
-import Link from "next/link";
-import { useTheme, ThemeProvider } from "next-themes";
-import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
-import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
+import Link from "next/link"
+import { ThemeProvider, useTheme } from "next-themes"
+import { useEffect, useState } from "react"
+import { motion } from "framer-motion"
+import { Card, CardContent } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
+import { Button } from "@/components/ui/button"
+import { Separator } from "@/components/ui/separator"
 import {
   ArrowLeft,
   Send,
@@ -22,17 +20,15 @@ import {
   MessageSquare,
   Sun,
   Moon,
-} from "lucide-react";
+} from "lucide-react"
 
-// Route metadata
+// Metadata
 export const metadata = {
   title: "AI Finance Assistant via Telegram – Ariyanto Catur Pamungkas",
-  description:
-    "Automated expense logging through chat, voice, or images on Telegram.",
+  description: "Automated expense logging through chat, voice, or images.",
   openGraph: {
     title: "AI Finance Assistant via Telegram",
-    description:
-      "Automated expense logging through chat, voice, or images on Telegram.",
+    description: "Automated expense logging through chat, voice, or images.",
     url: "https://example.com/projects/ai-finance-assistant",
     siteName: "Ariyanto Catur Pamungkas",
     type: "article",
@@ -40,18 +36,16 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Finance Assistant via Telegram",
-    description:
-      "Automated expense logging through chat, voice, or images on Telegram.",
+    description: "Automated expense logging through chat, voice, or images.",
   },
-};
+}
 
-// Theme toggle button
+// Theme toggle
 function ThemeToggle() {
-  const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-  if (!mounted) return null;
-
+  const { theme, setTheme } = useTheme()
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => setMounted(true), [])
+  if (!mounted) return null
   return (
     <Button
       variant="ghost"
@@ -61,18 +55,18 @@ function ThemeToggle() {
     >
       {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
     </Button>
-  );
+  )
 }
 
-// Page header component
+// Page header
 function PageHeader({
   title,
   subtitle,
   meta,
 }: {
-  title: string;
-  subtitle: string;
-  meta: string[];
+  title: string
+  subtitle: string
+  meta: string[]
 }) {
   return (
     <header className="space-y-6 py-12">
@@ -96,16 +90,16 @@ function PageHeader({
         ))}
       </div>
     </header>
-  );
+  )
 }
 
-// Generic section wrapper with motion reveal
+// Section wrapper
 function Section({
   title,
   children,
 }: {
-  title: string;
-  children: React.ReactNode;
+  title: string
+  children: React.ReactNode
 }) {
   return (
     <motion.section
@@ -118,22 +112,22 @@ function Section({
       <h2 className="text-xl font-semibold">{title}</h2>
       <div className="space-y-4">{children}</div>
     </motion.section>
-  );
+  )
 }
 
-// Timeline component
+// Timeline
 const processSteps = [
   { icon: Send, title: "Telegram trigger" },
   { icon: ScanText, title: "OCR/STT" },
   { icon: Tag, title: "Classification" },
   { icon: FileSpreadsheet, title: "Google Sheets" },
   { icon: MessageSquare, title: "Reply" },
-];
+]
 
 function Timeline({
   items,
 }: {
-  items: { icon: React.ComponentType<{ className?: string }>; title: string }[];
+  items: { icon: React.ComponentType<{ className?: string }>; title: string }[]
 }) {
   return (
     <Card>
@@ -151,10 +145,10 @@ function Timeline({
         </ol>
       </CardContent>
     </Card>
-  );
+  )
 }
 
-// Badge list for tech stack
+// Tech stack badges
 function Badges({ items }: { items: string[] }) {
   return (
     <div className="flex flex-wrap gap-2">
@@ -164,10 +158,10 @@ function Badges({ items }: { items: string[] }) {
         </Badge>
       ))}
     </div>
-  );
+  )
 }
 
-// Call to action buttons
+// CTA buttons
 function CTAButtons() {
   return (
     <div className="flex flex-col gap-4 sm:flex-row">
@@ -191,14 +185,15 @@ function CTAButtons() {
         </Button>
       </motion.div>
     </div>
-  );
+  )
 }
 
+// Page
 export default function Page() {
   return (
     <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
       <div className="min-h-screen bg-background text-foreground">
-        {/* Top navigation */}
+        {/* Top nav */}
         <header className="border-b">
           <div className="mx-auto flex max-w-[1100px] items-center justify-between px-6 py-4 md:px-8">
             <Link href="/" className="font-semibold">
@@ -298,5 +293,5 @@ export default function Page() {
         </footer>
       </div>
     </ThemeProvider>
-  );
+  )
 }
