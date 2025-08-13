@@ -5,7 +5,7 @@ import Features from "@/components/sections/Features";
 import HowItWorks from "@/components/sections/HowItWorks";
 import Testimonials from "@/components/sections/Testimonials";
 import FAQ from "@/components/sections/FAQ";
-import RequestForm from "@/components/RequestForm";
+import WebChat from "@/components/WebChat";
 import Footer from "@/components/sections/Footer";
 
 const Index = () => {
@@ -38,7 +38,7 @@ const Index = () => {
       <Features />
       <HowItWorks />
       <Testimonials />
-      <RequestForm />
+      <WebChat />
       <FAQ />
       <Footer />
 

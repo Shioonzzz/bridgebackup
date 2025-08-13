@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   const onCTAClick = () => {
@@ -38,7 +39,7 @@ const Hero = () => {
             Submit a Request
           </Button>
           <Button variant="secondary" size="lg" asChild aria-label="Open authentication page">
-            <a href="/auth">Log in</a>
+            <Link to="/auth">Log in</Link>
           </Button>
           <a href="#how-it-works" className="story-link text-sm">See how it works</a>
         </motion.div>

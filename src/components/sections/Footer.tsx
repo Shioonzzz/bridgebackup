@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 const Footer = () => {
   return (
     <footer className="border-t">
@@ -5,7 +6,7 @@ const Footer = () => {
         <div className="text-sm">© {new Date().getFullYear()} FlowBridge</div>
         <nav className="flex items-center gap-6 text-sm">
           <a href="mailto:hello@flowbridge.app" className="story-link">hello@flowbridge.app</a>
-          <a href="/privacy-policy" className="story-link">Privacy Policy</a>
+          <Link to="/privacy-policy" className="story-link">Privacy Policy</Link>
         </nav>
       </div>
     </footer>
