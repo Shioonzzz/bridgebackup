@@ -84,4 +84,76 @@ All colors MUST be HSL.
   .story-link {
     @apply underline underline-offset-4 decoration-primary hover:opacity-90 transition-colors;
   }
+
+  /* Editorial-tech design patterns */
+  .section-spacing {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .container-spacing {
+    @apply px-6 lg:px-8;
+  }
+
+  /* Focus rings for accessibility */
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+}
+
+@layer utilities {
+  /* Gradient utilities for cyan-violet design */
+  .gradient-cyan-violet {
+    background: linear-gradient(135deg, hsl(186 100% 94%) 0%, hsl(270 100% 95%) 100%);
+  }
+
+  .dark .gradient-cyan-violet {
+    background: linear-gradient(135deg, hsl(186 100% 6%) 0%, hsl(270 100% 7%) 100%);
+  }
+
+  .text-gradient-cyan-violet {
+    background: linear-gradient(135deg, hsl(186 83% 53%) 0%, hsl(270 83% 53%) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Smooth animations */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+
+  /* Custom shadows for editorial look */
+  .shadow-editorial {
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  }
+
+  .dark .shadow-editorial {
+    box-shadow: 0 1px 3px 0 rgb(255 255 255 / 0.1), 0 1px 2px -1px rgb(255 255 255 / 0.1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
