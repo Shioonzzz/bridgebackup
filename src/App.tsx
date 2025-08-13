@@ -9,6 +9,7 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import FinanceAssistant from "./pages/FinanceAssistant";
 import Journal from "./pages/Journal";
+import FinanceLoggingBot from "./pages/journal/finance-logging-bot";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
@@ -27,6 +28,10 @@ const App = () => (
             <Route path="/projects" element={<Projects />} />
             <Route path="/projects/finance-assistant" element={<FinanceAssistant />} />
             <Route path="/journal" element={<Journal />} />
+            <Route
+              path="/journal/finance-logging-bot"
+              element={<FinanceLoggingBot />}
+            />
             <Route path="/contact" element={<Contact />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
