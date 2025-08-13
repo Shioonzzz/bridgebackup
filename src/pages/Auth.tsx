@@ -54,10 +54,11 @@ const Auth = () => {
       const { error } = await supabase.auth.signInWithPassword({ email, password });
       if (error) throw error;
       toast({ title: "Signed in", description: "Welcome back!" });
-    } catch (err: any) {
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "Please check your credentials and try again.";
       toast({
         title: "Sign in failed",
-        description: err?.message || "Please check your credentials and try again.",
+        description: message,
         variant: "destructive",
       });
     } finally {
@@ -80,10 +81,11 @@ const Auth = () => {
         title: "Check your email",
         description: "We sent you a confirmation link to complete sign up.",
       });
-    } catch (err: any) {
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "Please try again with a different email/password.";
       toast({
         title: "Sign up failed",
-        description: err?.message || "Please try again with a different email/password.",
+        description: message,
         variant: "destructive",
       });
     } finally {

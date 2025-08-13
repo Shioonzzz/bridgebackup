@@ -22,8 +22,10 @@ export async function postToWebhook(data: RequestData) {
     },
   };
 
-  const url = (import.meta as any).env?.VITE_N8N_WEBHOOK_URL ||
-    "https://n8n-hxxkvjpy.ap-southeast-1.clawcloudrun.com/webhook-test/92353a61-2c73-401c-a21c-839b3ef112dc";
+const url = (
+import.meta as unknown as { env?: { VITE_N8N_WEBHOOK_URL?: string } }
+).env?.VITE_N8N_WEBHOOK_URL ||
+"https://n8n-hxxkvjpy.ap-southeast-1.clawcloudrun.com/webhook-test/92353a61-2c73-401c-a21c-839b3ef112dc";
 
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), 10000);
