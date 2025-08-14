@@ -222,19 +222,19 @@ const FeaturedProjects = () => {
       title: "AI Finance Assistant",
       description: "Telegram bot that automates expense tracking using OCR, speech-to-text, and intelligent categorization with Google Sheets integration.",
       tags: ["n8n", "Tesseract", "Deepgram", "Sheets"],
-      link: "#"
+      link: "/projects/ai-finance-assistant"
     },
     {
       title: "Simple Document Classifier",
       description: "LLM-powered document classification system using embeddings for automatic categorization and organization.",
       tags: ["LLM", "embeddings", "Python"],
-      link: "#"
+      link: "/projects"
     },
     {
       title: "Telegram Receipt Logger",
       description: "Automated receipt processing bot that extracts data from images and logs it to Google Sheets for expense tracking.",
       tags: ["OCR", "Sheets", "Telegram"],
-      link: "#"
+      link: "/projects"
     }
   ];
 
