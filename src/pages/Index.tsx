@@ -434,7 +434,7 @@ const TechStack = () => {
 // Call to Action Component
 const CallToAction = () => {
   return (
-    <section id="contact" className="container mx-auto px-6 py-24">
+    <section className="modern-container section-spacing">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
