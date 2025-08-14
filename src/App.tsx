@@ -40,6 +40,10 @@ const App = () => (
               path="/journal/formatting-numbers-dates"
               element={<FormattingNumbersDates />}
             />
+            <Route
+              path="/journal/first-time-ocr-stt"
+              element={<FirstTimeOCRSTT />}
+            />
             <Route path="/contact" element={<Contact />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
