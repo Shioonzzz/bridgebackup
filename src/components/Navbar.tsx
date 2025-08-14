@@ -3,36 +3,36 @@ import ModeToggle from "@/components/ModeToggle";
 
 const Navbar = () => {
   return (
-    <nav className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur">
-      <div className="container mx-auto flex items-center justify-between py-4">
+    <nav className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm shadow-soft">
+      <div className="modern-container flex items-center justify-between py-4">
         <Link
           to="/"
-          className="font-heading text-xl font-bold tracking-tight"
+          className="font-heading text-xl font-bold tracking-tight hover:text-primary transition-colors"
         >
           Ariyanto Catur Pamungkas
         </Link>
         <div className="flex items-center gap-6 text-sm font-medium">
           <Link
             to="/about"
-            className="transition-colors hover:text-primary"
+            className="modern-link"
           >
-            About
+            Work
           </Link>
           <Link
             to="/projects"
-            className="transition-colors hover:text-primary"
+            className="modern-link"
           >
             Projects
           </Link>
           <Link
             to="/journal"
-            className="transition-colors hover:text-primary"
+            className="modern-link"
           >
-            Journal
+            Writing
           </Link>
           <Link
             to="/contact"
-            className="transition-colors hover:text-primary"
+            className="modern-link"
           >
             Contact
           </Link>
