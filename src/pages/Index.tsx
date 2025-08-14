@@ -342,12 +342,12 @@ const WritingPreview = () => {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
             >
-              <Card className="hover:shadow-md transition-all duration-300 hover:border-primary/20">
+              <Card className="card-modern">
                 <CardContent className="p-6">
                   <div className="flex items-start justify-between">
                     <div className="flex-1">
-                      <h3 className="text-lg font-semibold leading-tight mb-2 hover:text-primary transition-colors">
-                        <a href={article.link}>{article.title}</a>
+                      <h3 className="text-lg font-semibold leading-tight mb-2">
+                        <a href={article.link} className="modern-link">{article.title}</a>
                       </h3>
                       <div className="flex items-center text-sm text-muted-foreground">
                         <Calendar className="mr-2 h-4 w-4" />
