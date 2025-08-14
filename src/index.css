@@ -151,13 +151,17 @@ All colors MUST be HSL.
 }
 
 @layer utilities {
-  /* Gradient utilities for cyan-violet design */
-  .gradient-cyan-violet {
-    background: linear-gradient(135deg, hsl(186 100% 94%) 0%, hsl(270 100% 95%) 100%);
+  /* Modern gradient utilities */
+  .bg-gradient-cyan-violet {
+    background: linear-gradient(135deg, hsl(186 83% 53%) 0%, hsl(270 83% 53%) 100%);
   }
 
-  .dark .gradient-cyan-violet {
-    background: linear-gradient(135deg, hsl(186 100% 6%) 0%, hsl(270 100% 7%) 100%);
+  .bg-gradient-cyan-violet-soft {
+    background: linear-gradient(135deg, hsl(186 100% 97%) 0%, hsl(270 100% 97%) 100%);
+  }
+
+  .dark .bg-gradient-cyan-violet-soft {
+    background: linear-gradient(135deg, hsl(186 100% 3%) 0%, hsl(270 100% 3%) 100%);
   }
 
   .text-gradient-cyan-violet {
@@ -165,6 +169,31 @@ All colors MUST be HSL.
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
+  }
+
+  /* Modern soft shadows */
+  .shadow-soft {
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  }
+
+  .shadow-soft-lg {
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  }
+
+  .shadow-soft-xl {
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  }
+
+  .dark .shadow-soft {
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  }
+
+  .dark .shadow-soft-lg {
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+  }
+
+  .dark .shadow-soft-xl {
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.3), 0 8px 10px -6px rgb(0 0 0 / 0.3);
   }
 
   /* Smooth animations */
@@ -176,13 +205,17 @@ All colors MUST be HSL.
     animation: slideUp 0.6s ease-out forwards;
   }
 
-  /* Custom shadows for editorial look */
-  .shadow-editorial {
-    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
   }
 
-  .dark .shadow-editorial {
-    box-shadow: 0 1px 3px 0 rgb(255 255 255 / 0.1), 0 1px 2px -1px rgb(255 255 255 / 0.1);
+  /* High contrast text for WCAG AA */
+  .text-high-contrast {
+    color: hsl(0 0% 9%);
+  }
+
+  .dark .text-high-contrast {
+    color: hsl(0 0% 91%);
   }
 }
 
