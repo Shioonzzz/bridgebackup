@@ -316,7 +316,7 @@ const WritingPreview = () => {
   ];
 
   return (
-    <section id="writing" className="container mx-auto px-6 py-24">
+    <section className="modern-container section-spacing">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
