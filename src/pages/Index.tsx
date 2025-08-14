@@ -67,10 +67,10 @@ const Navbar = () => {
           Ariyanto Catur Pamungkas
         </a>
         <div className="flex items-center gap-6 text-sm font-medium">
-          <a href="#highlights" className="transition-colors hover:text-primary">Work</a>
-          <a href="#projects" className="transition-colors hover:text-primary">Projects</a>
-          <a href="#writing" className="transition-colors hover:text-primary">Writing</a>
-          <a href="#contact" className="transition-colors hover:text-primary">Contact</a>
+          <a href="/about" className="modern-link">Work</a>
+          <a href="/projects" className="modern-link">Projects</a>
+          <a href="/journal" className="modern-link">Writing</a>
+          <a href="/contact" className="modern-link">Contact</a>
           <ThemeToggle />
         </div>
       </div>
