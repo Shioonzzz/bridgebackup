@@ -480,13 +480,13 @@ const SiteFooter = () => {
           <div className="flex gap-6 text-sm">
             <a 
               href="mailto:Bejobinggo21@gmail.com" 
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="modern-link text-muted-foreground"
             >
               Email
             </a>
             <a 
               href="https://linkedin.com/in/bejo-binggo-808464343/" 
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="modern-link text-muted-foreground"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -494,7 +494,7 @@ const SiteFooter = () => {
             </a>
             <a 
               href="https://github.com/Shioonzzz" 
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="modern-link text-muted-foreground"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -502,7 +502,7 @@ const SiteFooter = () => {
             </a>
             <a 
               href="https://instagram.com/ariyanto_catur.p" 
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="modern-link text-muted-foreground"
               target="_blank"
               rel="noopener noreferrer"
             >
