@@ -17,8 +17,13 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 217 33% 17%;
 
-    --primary: 243 75% 59%;
+    /* Cyan-to-violet gradient primary */
+    --primary: 186 83% 53%;
     --primary-foreground: 0 0% 100%;
+
+    /* Gradient colors for cyan-violet theme */
+    --cyan: 186 83% 53%;
+    --violet: 270 83% 53%;
 
     --secondary: 214 32% 91%;
     --secondary-foreground: 217 33% 17%;
@@ -26,7 +31,7 @@ All colors MUST be HSL.
     --muted: 214 32% 91%;
     --muted-foreground: 215 16% 47%;
 
-    --accent: 152 76% 40%;
+    --accent: 186 83% 53%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
@@ -34,9 +39,11 @@ All colors MUST be HSL.
 
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 217 33% 17%;
+    --ring: 186 83% 53%;
 
-    --radius: 0.5rem;
+    /* Modern rounded corners */
+    --radius: 1rem;
+    --radius-lg: 1.5rem;
   }
 
   .dark {
@@ -49,7 +56,7 @@ All colors MUST be HSL.
     --popover: 217 33% 17%;
     --popover-foreground: 214 32% 91%;
 
-    --primary: 243 75% 59%;
+    --primary: 186 83% 53%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 217 33% 24%;
@@ -58,7 +65,7 @@ All colors MUST be HSL.
     --muted: 217 33% 24%;
     --muted-foreground: 214 32% 91%;
 
-    --accent: 152 76% 40%;
+    --accent: 186 83% 53%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
@@ -66,7 +73,7 @@ All colors MUST be HSL.
 
     --border: 217 33% 24%;
     --input: 217 33% 24%;
-    --ring: 214 32% 91%;
+    --ring: 186 83% 53%;
   }
 }
 
