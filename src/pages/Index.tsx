@@ -465,8 +465,8 @@ const CallToAction = () => {
 // Site Footer Component
 const SiteFooter = () => {
   return (
-    <footer className="border-t bg-muted/50">
-      <div className="container mx-auto px-6 py-12">
+    <footer className="border-t bg-muted/50 shadow-soft">
+      <div className="modern-container py-12">
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
           <div className="text-center md:text-left">
             <p className="font-medium">© 2025 Ariyanto Catur Pamungkas</p>
