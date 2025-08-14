@@ -280,7 +280,7 @@ const FeaturedProjects = () => {
                     </Badge>
                   ))}
                 </div>
-                <Button variant="outline" className="w-full" asChild>
+                <Button variant="outline" className="btn-outline-subtle w-full" asChild>
                   <a href={project.link}>
                     View project
                     <ExternalLink className="ml-2 h-3 w-3" />
