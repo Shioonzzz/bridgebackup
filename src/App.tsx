@@ -35,6 +35,10 @@ const App = () => (
               path="/journal/finance-logging-bot"
               element={<FinanceLoggingBot />}
             />
+            <Route
+              path="/journal/formatting-numbers-dates"
+              element={<FormattingNumbersDates />}
+            />
             <Route path="/contact" element={<Contact />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
