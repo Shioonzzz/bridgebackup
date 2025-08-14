@@ -193,7 +193,7 @@ const Highlights = () => {
             viewport={{ once: true }}
             whileHover={{ y: -5 }}
           >
-            <Card className="h-full border-2 hover:border-primary/20 transition-all duration-300 hover:shadow-lg">
+            <Card className="card-modern h-full">
               <CardHeader>
                 <div className="flex items-center gap-4">
                   <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-500/10 to-violet-500/10 text-primary">
