@@ -129,13 +129,13 @@ const Hero = () => {
         transition={{ duration: 0.6, delay: 0.5 }}
         className="mt-8 flex flex-wrap justify-center gap-4"
       >
-        <Button size="lg" className="h-12 px-8" asChild>
-          <a href="#projects">
+        <Button size="lg" className="btn-gradient h-12 px-8" asChild>
+          <a href="/projects">
             View Projects
             <ChevronRight className="ml-2 h-4 w-4" />
           </a>
         </Button>
-        <Button variant="outline" size="lg" className="h-12 px-8" asChild>
+        <Button variant="outline" size="lg" className="btn-outline-subtle h-12 px-8" asChild>
           <a href="mailto:Bejobinggo21@gmail.com">
             <Mail className="mr-2 h-4 w-4" />
             Contact
