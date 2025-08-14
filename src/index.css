@@ -88,22 +88,65 @@ All colors MUST be HSL.
 }
 
 @layer components {
-  .story-link {
-    @apply underline underline-offset-4 decoration-primary hover:opacity-90 transition-colors;
+  /* Modern link styles with gentle underline animation */
+  .modern-link {
+    @apply relative text-foreground transition-colors duration-300 hover:text-primary;
   }
 
-  /* Editorial-tech design patterns */
+  .modern-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0%;
+    height: 1px;
+    background: linear-gradient(90deg, hsl(var(--cyan)), hsl(var(--violet)));
+    transition: width 0.3s ease-out;
+  }
+
+  .modern-link:hover::after {
+    width: 100%;
+  }
+
+  /* Modern container with max width ~1100px */
+  .modern-container {
+    @apply mx-auto max-w-7xl px-6 sm:px-8;
+    max-width: 1100px;
+  }
+
+  /* Spacious section layouts */
   .section-spacing {
     @apply py-16 md:py-24 lg:py-32;
   }
 
-  .container-spacing {
-    @apply px-6 lg:px-8;
+  /* Gradient button primary */
+  .btn-gradient {
+    @apply bg-gradient-to-r from-cyan-500 to-violet-500 text-white rounded-2xl px-6 py-3 font-medium shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+
+  /* Outline subtle button secondary */
+  .btn-outline-subtle {
+    @apply border border-border/50 text-foreground rounded-2xl px-6 py-3 font-medium hover:bg-muted/50 hover:border-primary/30 transition-all duration-300 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+
+  /* Modern badges - small rounded pills */
+  .badge-modern {
+    @apply inline-flex items-center px-3 py-1 text-xs font-medium rounded-full bg-secondary/50 text-secondary-foreground border border-border/30 hover:bg-secondary/70 transition-colors duration-200;
+  }
+
+  /* Tech tag badges with gradient accent */
+  .badge-tech {
+    @apply inline-flex items-center px-3 py-1 text-xs font-medium rounded-full bg-gradient-to-r from-cyan-50 to-violet-50 dark:from-cyan-950/30 dark:to-violet-950/30 text-foreground border border-cyan-200/30 dark:border-cyan-800/30 hover:border-primary/50 transition-all duration-200;
+  }
+
+  /* Modern card with soft shadows and rounded corners */
+  .card-modern {
+    @apply bg-card border border-border/50 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 hover:border-primary/20;
   }
 
   /* Focus rings for accessibility */
   .focus-ring {
-    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background;
   }
 }
 
