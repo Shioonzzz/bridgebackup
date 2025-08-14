@@ -265,7 +265,7 @@ const FeaturedProjects = () => {
             viewport={{ once: true }}
             whileHover={{ y: -5 }}
           >
-            <Card className="h-full hover:shadow-lg transition-all duration-300 border-2 hover:border-primary/20">
+            <Card className="card-modern h-full">
               <CardHeader>
                 <CardTitle className="text-xl leading-tight">{project.title}</CardTitle>
                 <CardDescription className="text-base leading-relaxed">
