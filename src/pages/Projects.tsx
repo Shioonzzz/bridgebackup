@@ -6,42 +6,25 @@ const Projects = () => {
     <Layout>
       <main className="container mx-auto px-6 py-24">
         <h1 className="mb-8 text-3xl font-heading font-bold">Projects</h1>
-        <div className="grid gap-6 sm:grid-cols-2">
-          <div className="rounded border p-4">
+        <div className="max-w-2xl mx-auto">
+          <div className="rounded border p-6">
             <h2 className="text-xl font-heading font-semibold">AI Finance Assistant via Telegram</h2>
             <p className="mb-4 text-muted-foreground">
               Automated finance logging bot using n8n, OCR, STT, and Google Sheets.
             </p>
-            <Link to="/projects/ai-finance-assistant" className="text-indigo-600 underline">
-              View Case Study
-            </Link>
-          </div>
-          <div className="rounded border p-4">
-            <h2 className="text-xl font-heading font-semibold">Simple Document Classifier</h2>
-            <p className="mb-4 text-muted-foreground">
-              LLM-powered document classification system using embeddings for automatic categorization.
-            </p>
-            <Link to="/projects" className="text-indigo-600 underline">
-              View Case Study
-            </Link>
-          </div>
-          <div className="rounded border p-4">
-            <h2 className="text-xl font-heading font-semibold">Telegram Receipt Logger</h2>
-            <p className="mb-4 text-muted-foreground">
-              Automated receipt processing bot that extracts data from images and logs to Google Sheets.
-            </p>
-            <Link to="/projects" className="text-indigo-600 underline">
-              View Case Study
-            </Link>
-          </div>
-          <div className="rounded border p-4">
-            <h2 className="text-xl font-heading font-semibold">No-Code Workflow Solutions</h2>
-            <p className="mb-4 text-muted-foreground">
-              Various automation workflows built with n8n for different business use cases.
-            </p>
-            <Link to="/projects" className="text-indigo-600 underline">
-              View Case Study
-            </Link>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <Link to="/projects/ai-finance-assistant" className="text-indigo-600 underline">
+                View Case Study
+              </Link>
+              <a
+                href="https://t.me/Aiagent_assitance_bot"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-indigo-600 underline"
+              >
+                Try Telegram Bot
+              </a>
+            </div>
           </div>
         </div>
       </main>
