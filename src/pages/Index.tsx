@@ -450,7 +450,7 @@ const CallToAction = () => {
             Whether it's a workflow automation, AI integration, or custom bot solution, 
             I'd love to help bring your ideas to life.
           </p>
-          <Button size="lg" className="h-12 px-8" asChild>
+          <Button size="lg" className="btn-gradient h-12 px-8" asChild>
             <a href="mailto:Bejobinggo21@gmail.com">
               <Mail className="mr-2 h-4 w-4" />
               Start a conversation
