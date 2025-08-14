@@ -58,8 +58,8 @@ const ThemeToggle = () => {
 // Navbar Component
 const Navbar = () => {
   return (
-    <nav className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
-      <div className="container mx-auto flex items-center justify-between py-4 px-6">
+    <nav className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm shadow-soft">
+      <div className="modern-container flex items-center justify-between py-4">
         <a 
           href="/" 
           className="font-heading text-xl font-bold tracking-tight hover:text-primary transition-colors"
