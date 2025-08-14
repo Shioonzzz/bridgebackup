@@ -10,19 +10,72 @@ const Projects = () => {
   return (
     <Layout>
       <main className="modern-container section-spacing">
-        {/* Header */}
+        {/* Header - copied from homepage */}
         <motion.header
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="relative flex min-h-[85vh] flex-col items-center justify-center overflow-hidden text-center px-6 mb-16"
         >
-          <h1 className="text-4xl font-heading font-bold tracking-tight md:text-5xl mb-6 text-high-contrast">
-            Projects
-          </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Explore my featured automation project showcasing AI integration in real-world workflows.
-          </p>
+          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-cyan-50 via-violet-50 to-background dark:from-cyan-950/20 dark:via-violet-950/20 dark:to-background" />
+          <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_center,rgba(120,119,198,0.1),transparent_50%)]" />
+
+          <motion.div
+            initial={{ scale: 0.95 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+          >
+            <Badge variant="secondary" className="mb-6 bg-gradient-to-r from-cyan-100 to-violet-100 dark:from-cyan-900 dark:to-violet-900 border-0">
+              <Bot className="mr-2 h-3 w-3" />
+              Featured Project · 2025
+            </Badge>
+          </motion.div>
+
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="text-5xl font-heading font-bold tracking-tight md:text-7xl bg-gradient-to-r from-foreground via-foreground to-foreground/80 bg-clip-text"
+          >
+            AI Finance
+            <br />
+            <span className="bg-gradient-to-r from-cyan-600 to-violet-600 bg-clip-text text-transparent">
+              Assistant
+            </span>
+          </motion.h1>
+
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.4 }}
+            className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl"
+          >
+            Automated finance logging bot using n8n, OCR, STT, and Google Sheets integration.
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.5 }}
+            className="mt-8 flex flex-wrap justify-center gap-4"
+          >
+            <Button size="lg" className="btn-gradient h-12 px-8" asChild>
+              <Link to="/projects/ai-finance-assistant">
+                View Case Study
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <Button variant="outline" size="lg" className="btn-outline-subtle h-12 px-8" asChild>
+              <a
+                href="https://t.me/Aiagent_assitance_bot"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <ExternalLink className="mr-2 h-4 w-4" />
+                Try Bot
+              </a>
+            </Button>
+          </motion.div>
         </motion.header>
 
         {/* AI Finance Assistant Card */}
