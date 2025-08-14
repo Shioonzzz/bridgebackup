@@ -12,6 +12,7 @@ import AIFinanceAssistantDemo from "./pages/projects/ai-finance-assistant-demo";
 import Journal from "./pages/Journal";
 import FinanceLoggingBot from "./pages/journal/finance-logging-bot";
 import FormattingNumbersDates from "./pages/journal/formatting-numbers-dates";
+import FirstTimeOCRSTT from "./pages/journal/first-time-ocr-stt";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
