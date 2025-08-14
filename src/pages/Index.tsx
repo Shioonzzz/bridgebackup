@@ -421,10 +421,7 @@ const TechStack = () => {
             viewport={{ once: true }}
             whileHover={{ scale: 1.05 }}
           >
-            <Badge 
-              variant="secondary" 
-              className="text-sm py-2 px-4 hover:bg-primary hover:text-primary-foreground transition-colors duration-300"
-            >
+            <Badge className="badge-tech text-sm py-2 px-4">
               {tech}
             </Badge>
           </motion.div>
