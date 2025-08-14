@@ -369,7 +369,7 @@ const WritingPreview = () => {
           viewport={{ once: true }}
           className="text-center mt-8"
         >
-          <Button variant="outline" asChild>
+          <Button variant="outline" className="btn-outline-subtle" asChild>
             <a href="/journal">
               Read all articles
               <ChevronRight className="ml-2 h-4 w-4" />
