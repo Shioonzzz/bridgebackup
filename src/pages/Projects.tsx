@@ -4,14 +4,14 @@ import { motion } from "framer-motion";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Bot, Workflow } from "lucide-react";
+import { ArrowRight, Bot } from "lucide-react";
 
 const Projects = () => {
   return (
     <Layout>
-      <span id="build-id" className="hidden">ai-fa-routes-v1</span>
+      <span id="build-id" className="hidden">ai-fa-builder-v1</span>
 
-      <main className="container mx-auto px-6 py-16 max-w-6xl">
+      <main className="modern-container section-spacing">
         {/* Header */}
         <motion.header
           initial={{ opacity: 0, y: 20 }}
@@ -20,114 +20,66 @@ const Projects = () => {
           className="text-center mb-16"
         >
           <h1 className="text-4xl font-heading font-bold tracking-tight md:text-5xl mb-4">
-            Featured Project
+            Projects
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Dive deep into the AI Finance Assistant - a comprehensive automation solution
-            that transforms how expenses are tracked and managed.
+            Explore my featured automation project showcasing AI integration in real-world workflows.
           </p>
         </motion.header>
 
-        {/* AI Finance Assistant Project Card */}
+        {/* AI Finance Assistant Card */}
         <motion.section
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="max-w-4xl mx-auto"
         >
-          <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/20 rounded-2xl overflow-hidden">
-            <div className="bg-gradient-to-br from-cyan-50/50 to-violet-50/50 dark:from-cyan-950/20 dark:to-violet-950/20 p-1">
+          <Card className="card-modern group hover:shadow-soft-xl transition-all duration-500">
+            <div className="bg-gradient-cyan-violet-soft p-1 rounded-2xl">
               <div className="bg-card rounded-xl">
                 <CardHeader className="pb-4">
-                  <div className="flex items-start justify-between">
-                    <div className="flex items-center gap-3 mb-4">
-                      <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500/10 to-violet-500/10">
-                        <Bot className="h-6 w-6 text-primary" aria-hidden="true" />
-                      </div>
-                      <div>
-                        <CardTitle className="text-2xl font-bold group-hover:text-primary transition-colors">
-                          AI Finance Assistant
-                        </CardTitle>
-                        <CardDescription className="text-base mt-1">
-                          Automated expense tracking via Telegram
-                        </CardDescription>
-                      </div>
+                  <div className="flex items-center gap-4 mb-4">
+                    <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-500/10 to-violet-500/10">
+                      <Bot className="h-8 w-8 text-primary" aria-hidden="true" />
                     </div>
-                    <Badge variant="outline" className="bg-gradient-to-r from-cyan-100 to-violet-100 dark:from-cyan-900 dark:to-violet-900 border-0">
-                      <Workflow className="mr-2 h-3 w-3" aria-hidden="true" />
-                      Live Project
-                    </Badge>
+                    <div className="flex-1">
+                      <CardTitle className="text-3xl font-bold group-hover:text-primary transition-colors mb-2">
+                        AI Finance Assistant
+                      </CardTitle>
+                      <CardDescription className="text-lg leading-relaxed">
+                        Telegram bot for expense tracking using OCR/STT, classification, and Google Sheets.
+                      </CardDescription>
+                    </div>
                   </div>
                 </CardHeader>
 
-                <CardContent className="space-y-6">
-                  <p className="text-lg leading-relaxed text-muted-foreground">
-                    A comprehensive automation solution that processes expense entries through text,
-                    voice messages, and receipt photos. Built with n8n workflows, the system leverages
-                    OCR and speech-to-text technologies to automatically categorize and log expenses
-                    to Google Sheets.
-                  </p>
-
-                  {/* Key Features */}
-                  <div className="space-y-3">
-                    <h3 className="font-semibold text-lg">Key Features</h3>
-                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm">
-                      <li className="flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                        Multi-input processing (text, voice, photo)
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                        Automatic expense categorization
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                        OCR receipt processing
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                        Real-time Google Sheets integration
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                        Speech-to-text conversion
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                        Telegram bot interface
-                      </li>
-                    </ul>
-                  </div>
-
-                  {/* Technology Stack */}
-                  <div className="space-y-3">
-                    <h3 className="font-semibold text-lg">Technology Stack</h3>
-                    <div className="flex flex-wrap gap-2">
-                      <Badge variant="secondary" className="hover:bg-primary hover:text-primary-foreground transition-colors">
-                        n8n
-                      </Badge>
-                      <Badge variant="secondary" className="hover:bg-primary hover:text-primary-foreground transition-colors">
-                        Tesseract
-                      </Badge>
-                      <Badge variant="secondary" className="hover:bg-primary hover:text-primary-foreground transition-colors">
-                        Deepgram
-                      </Badge>
-                      <Badge variant="secondary" className="hover:bg-primary hover:text-primary-foreground transition-colors">
-                        Google Sheets
-                      </Badge>
-                    </div>
+                <CardContent className="space-y-8">
+                  {/* Technology Badges */}
+                  <div className="flex flex-wrap gap-3 justify-center sm:justify-start">
+                    <Badge className="badge-tech text-sm py-2 px-4">
+                      n8n
+                    </Badge>
+                    <Badge className="badge-tech text-sm py-2 px-4">
+                      Tesseract
+                    </Badge>
+                    <Badge className="badge-tech text-sm py-2 px-4">
+                      Deepgram
+                    </Badge>
+                    <Badge className="badge-tech text-sm py-2 px-4">
+                      Sheets
+                    </Badge>
                   </div>
 
                   {/* CTA Button */}
-                  <div className="pt-4">
+                  <div className="flex justify-center">
                     <Button
                       asChild
                       size="lg"
-                      className="w-full sm:w-auto group/btn h-12 px-8 bg-gradient-to-r from-cyan-600 to-violet-600 hover:from-cyan-700 hover:to-violet-700 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                      className="btn-gradient h-14 px-8 text-lg font-semibold group/btn"
                     >
                       <Link to="/projects/ai-finance-assistant">
-                        View Project Details
-                        <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover/btn:translate-x-1" aria-hidden="true" />
+                        View project
+                        <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover/btn:translate-x-1" aria-hidden="true" />
                       </Link>
                     </Button>
                   </div>
@@ -135,19 +87,6 @@ const Projects = () => {
               </div>
             </div>
           </Card>
-        </motion.section>
-
-        {/* Additional Info */}
-        <motion.section
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-center mt-16"
-        >
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            This project showcases practical AI integration in everyday workflows,
-            demonstrating how no-code tools can create sophisticated automation solutions.
-          </p>
         </motion.section>
       </main>
     </Layout>
