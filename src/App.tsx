@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
 import FinanceAssistant from "./pages/FinanceAssistant";
+import AIFinanceAssistantOverview from "./pages/AIFinanceAssistantOverview";
 import AIFinanceAssistantDemo from "./pages/projects/ai-finance-assistant-demo";
 import Journal from "./pages/Journal";
 import FinanceLoggingBot from "./pages/journal/finance-logging-bot";
